@@ -1,4 +1,6 @@
-# rpi-bookworm-mavros
+# rpi-mavros
+
+> Prebuilt ROS 2 Jazzy + MAVROS `.deb` for Raspberry Pi OS Bookworm (RPi 4B, arm64) — no source build required.
 
 Prebuilt **ROS 2 Jazzy MAVROS** overlay for **Raspberry Pi OS 64-bit (Bookworm / Debian 12)** on Raspberry Pi 4B (`arm64`).
 
