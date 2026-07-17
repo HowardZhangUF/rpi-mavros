@@ -17,7 +17,7 @@ sudo apt install ./ros-jazzy-desktop-0.3.2_20240525_arm64.deb
 ## Install
 
 ```bash
-wget https://github.com/<you>/rpi-bookworm-mavros/releases/download/v1.0.0/ros-jazzy-mavros-bundle_1.0.0_arm64.deb
+wget https://github.com/HowardZhangUF/rpi-bookworm-mavros/releases/download/v1.0.0/ros-jazzy-mavros-bundle_1.0.0_arm64.deb
 sudo apt install ./ros-jazzy-mavros-bundle_1.0.0_arm64.deb
 ```
 
